@@ -15,6 +15,7 @@ Outil d'optimisation Windows 10 / 11 en un seul fichier `.exe` (aucune installat
 | # | Module | Détails | Réversible |
 |---|--------|---------|-----------|
 | **D** | **Diagnostic** | Détecte les vrais goulots d'étranglement : Windows sur disque dur, RAM insuffisante, une seule barrette (pas de double canal), XMP/EXPO désactivé, pilote graphique ancien, disque plein, trop de programmes au démarrage, PC jamais redémarré – avec un conseil pour chaque point | – |
+| **C** | **Composants du PC** | Liste complète : processeur (cœurs, fréquence, cache), carte graphique (VRAM, pilote), chaque barrette de RAM (type DDR, vitesse, référence, emplacements libres), carte mère, BIOS, Secure Boot, TPM, disques (SSD/HDD, NVMe, état de santé), partitions, écrans (taille), cartes réseau, audio, santé de la batterie. Enregistrable sur le Bureau (sans numéros de série ni adresses MAC) | – |
 | **S** | **Analyse de sécurité** | Voir la section ci-dessous | – |
 | 1 | Point de restauration | Créé automatiquement avant « Tout optimiser » | – |
 | 2 | Nettoyage en profondeur | %TEMP%, Windows\Temp, cache Windows Update, rapports d'erreurs, crash dumps, caches de shaders (DirectX/NVIDIA/AMD/Intel), caches navigateurs (Chrome, Edge, Brave, Opera, Firefox), Discord, miniatures, corbeille. **Historique, mots de passe et cookies ne sont pas touchés.** | Non (fichiers supprimés) |
